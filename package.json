@@ -1,0 +1,16 @@
+{
+  "name": "validador-links-cli",
+  "version": "1.0.0",
+  "description": "CLI para validar URLs e status HTTP",
+  "main": "cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "node-fetch": "^3.3.2"
+  }
+}
